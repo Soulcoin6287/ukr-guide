@@ -2,53 +2,53 @@
   "https://commission.europa.eu/topics/eu-solidarity-ukraine_en": {
     "fail_count": 0,
     "hash": "0ca0b39285c65c96ad2d4afd1aee3dafefe6dfb6c694528849cfc7912dac6bb7",
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-11",
     "reported_unavailable": false,
     "status": 200
   },
   "https://eprs.europarl.europa.eu/contents/publications/EPRS/2026/09/EPRS_BRI(2026)791473.html": {
     "fail_count": 0,
     "hash": "9febc87d8058281a7c6162b76aaca87ddd1a0a73af512a349bb9afc601c88559",
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-11",
     "reported_unavailable": false,
     "status": 200
   },
   "https://help.unhcr.org/czechia/": {
-    "fail_count": 60,
-    "last_error": "HTTP 403",
+    "fail_count": 61,
+    "last_error": "HTTP 404",
     "reported_unavailable": true,
-    "status": 403
+    "status": 404
   },
   "https://help.unhcr.org/germany/": {
-    "fail_count": 55,
+    "fail_count": 0,
     "hash": "14f2a2b8f7132f5cf58789aa58670e1ed8c152021b0423f582849122f463147b",
     "last_error": "HTTP 403",
-    "last_ok": "2026-10-15",
-    "pending": "2f04e2cec34e42d981bae3571d17f64c23ab68dbc2a2e2dfe579f740ec313f23",
-    "reported_unavailable": true,
-    "status": 403
+    "last_ok": "2026-12-11",
+    "pending": "0af270fdd7126503fb35a2f2a2b50ace73e5a68fe3c27d5c8c5299c6f598fea0",
+    "reported_unavailable": false,
+    "status": 200
   },
   "https://help.unhcr.org/poland/": {
-    "fail_count": 55,
+    "fail_count": 0,
     "hash": "6464b85e8191e9da4db832ac4da8c4144c5758ad8f165a80f82d3578f72fe394",
     "last_error": "HTTP 403",
-    "last_ok": "2026-10-15",
-    "pending": "5d7a86aff77c89030d1a438f73f0a28ba62ffdbc5698fc7f8932e2a89b5d6b3b",
-    "reported_unavailable": true,
-    "status": 403
+    "last_ok": "2026-12-11",
+    "pending": "2cdb4577541be328e44be5a6731fcf6f1cc722a00eb8557e5270f28e7ea22300",
+    "reported_unavailable": false,
+    "status": 200
   },
   "https://home-affairs.ec.europa.eu/news/commission-proposes-extend-temporary-protection-people-fleeing-ukraine-additional-year-2026-06-26_en": {
     "fail_count": 0,
     "hash": "c398b5b2b63ef1db5b0c3b5c859daf70c273b3499bc2d57db00c0dd40783ce87",
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-11",
     "reported_unavailable": false,
     "status": 200
   },
   "https://www.bamf.de/": {
     "fail_count": 0,
     "hash": "e9618e9ad18d0858fc13a95394ebd649a561849c762275f0379565dc1797d4d4",
-    "last_ok": "2026-12-10",
-    "pending": "f47a34163261ea6c568092aa0e704a5dea96f388f8e1d4930873148ee582b101",
+    "last_ok": "2026-12-11",
+    "pending": "8abfa89f0b456a41371235dc984fba08be8636f74e57800fe8ddc9d57ff42660",
     "reported_unavailable": false,
     "status": 200
   },
@@ -56,7 +56,7 @@
     "fail_count": 0,
     "hash": "b6af32bee34b0c29d83652b03ff60557f59cf7b36eb2f6cf9841da09f63594c5",
     "last_error": "TimeoutError",
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-11",
     "reported_unavailable": false,
     "status": 200
   },
@@ -64,12 +64,12 @@
     "fail_count": 0,
     "hash": "8e8224fcb77f20d1b452625debe8421fbe026979143b0a5a3c136b9a536e53d3",
     "last_error": "RemoteDisconnected",
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-11",
     "reported_unavailable": false,
     "status": 200
   },
   "https://www.mv.gov.cz/": {
-    "fail_count": 1,
+    "fail_count": 2,
     "hash": "4a33d6e2a4292643f597d8fbaa03572f8faed914d99ae9e92dc5e535636712be",
     "last_error": "HTTP 503",
     "last_ok": "2026-12-09",

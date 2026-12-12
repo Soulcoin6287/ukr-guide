@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-12",
+    "country": "Німеччина",
+    "title": "Федеральне відомство з міграції та біженців (BAMF)",
+    "url": "https://www.bamf.de/",
+    "type": "changed"
+  },
+  {
+    "date": "2026-12-12",
+    "country": "Чехія",
+    "title": "Міністерство внутрішніх справ Чехії",
+    "url": "https://www.mv.gov.cz/",
+    "type": "unavailable"
+  },
+  {
     "date": "2026-12-10",
     "country": "Європейський Союз (загальне)",
     "title": "Єврокомісія: тема «EU solidarity with Ukraine»",

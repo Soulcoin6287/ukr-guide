@@ -14,13 +14,13 @@
     "status": 200
   },
   "https://help.unhcr.org/czechia/": {
-    "fail_count": 65,
+    "fail_count": 66,
     "last_error": "HTTP 403",
     "reported_unavailable": true,
     "status": 403
   },
   "https://help.unhcr.org/germany/": {
-    "fail_count": 1,
+    "fail_count": 2,
     "hash": "14f2a2b8f7132f5cf58789aa58670e1ed8c152021b0423f582849122f463147b",
     "last_error": "HTTP 403",
     "last_ok": "2026-12-14",
@@ -29,7 +29,7 @@
     "status": 403
   },
   "https://help.unhcr.org/poland/": {
-    "fail_count": 1,
+    "fail_count": 2,
     "hash": "6464b85e8191e9da4db832ac4da8c4144c5758ad8f165a80f82d3578f72fe394",
     "last_error": "HTTP 403",
     "last_ok": "2026-12-14",
@@ -48,7 +48,7 @@
     "fail_count": 0,
     "hash": "8abfa89f0b456a41371235dc984fba08be8636f74e57800fe8ddc9d57ff42660",
     "last_ok": "2026-12-16",
-    "pending": "9b99d947dff38461341f19fd973698b4eaee5e69ece476e5f2444feab822f1b1",
+    "pending": "c8cc0d4d4167a644f63c6fd04bbf299069d47bfa02de85b69dd8fcb0a4fa6bb7",
     "reported_unavailable": false,
     "status": 200
   },
@@ -62,15 +62,14 @@
   },
   "https://www.gov.pl/web/udsc": {
     "fail_count": 0,
-    "hash": "8e8224fcb77f20d1b452625debe8421fbe026979143b0a5a3c136b9a536e53d3",
+    "hash": "60656c0b92546e0d3517c5148d98d6c2094910cada158d7b50f9c825e5ef376c",
     "last_error": "RemoteDisconnected",
     "last_ok": "2026-12-16",
-    "pending": "60656c0b92546e0d3517c5148d98d6c2094910cada158d7b50f9c825e5ef376c",
     "reported_unavailable": false,
     "status": 200
   },
   "https://www.mv.gov.cz/": {
-    "fail_count": 6,
+    "fail_count": 7,
     "hash": "4a33d6e2a4292643f597d8fbaa03572f8faed914d99ae9e92dc5e535636712be",
     "last_error": "HTTP 503",
     "last_ok": "2026-12-09",

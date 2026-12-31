@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-31",
+    "country": "Польща",
+    "title": "UNHCR Польща: довідковий сайт",
+    "url": "https://help.unhcr.org/poland/",
+    "type": "unavailable"
+  },
+  {
+    "date": "2026-12-31",
+    "country": "Німеччина",
+    "title": "UNHCR Німеччина: довідковий сайт",
+    "url": "https://help.unhcr.org/germany/",
+    "type": "unavailable"
+  },
+  {
     "date": "2026-12-30",
     "country": "Польща",
     "title": "Управління у справах іноземців (UdSC), gov.pl",
